@@ -25,3 +25,16 @@ for (const image of images) {
         {updateDisplayedImage(e);}
     });
 }
+
+function updateDisplayedImage(e) {
+    displayedImage.src = e.target.src;
+    displayedImage.alt = e.target.alt;
+}
+
+btn.addEventListener("click", () => {if (btn.classList.contains("dark")) {
+    btn.textContent = "lighten";
+    overlay.style.background = "rgb(0 0 0 / 0)";
+}
+
+btn.classList.toggle("dark");
+});
