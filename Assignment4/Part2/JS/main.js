@@ -4,7 +4,7 @@ const thumbBar = document.querySelector(".thumb-bar");
 const btn = document.querySelector("button");
 const overlay = document.querySelector(".overlay");
 
-const images [
+const images = [
     {filename: "pic1.jpg", alt: "Closeup of a human eye"},
     {filename: "pic2.jpg", alt: "Wave-looking rock"},
     {filename: "pic3.jpg", alt: "White and Purple Pansies"},
