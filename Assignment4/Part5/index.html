@@ -15,38 +15,57 @@ This is the Assignment 4 Part 5 page for Web Development - Fundamentals
     <script defer src="JS/main.js"></script>
   </head>
   <body>
-    We want your feedback!
+    <h1>We want your feedback!</h1>
 
-    We're very excited that you visited the little house in the woods,
+    <p>We're very excited that you visited the little house in the woods,
     and we want to hear what you thought of it! Please fill in the below
     sections. You don't need to provide your name or contact details, but
     if you do, we'll enter you into a prize draw where you'll have a chance
-    to win prizes.
+    to win prizes.</p>
 
     --
+<form>
+    <div class="form-selection">
+        <h2>Facilities</h2>
 
-    Facilities
+        <fieldset>
+            <legend>Was the porridge</legend>
+            <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+            <label for="porridge-hot">Too hot?</label>
+            <input type="radio" id="porridge-cold" name="porridge" value="cold" checked>
+            <label for="porridge-cold">Too cold?</label>
+            <input type="radio" id="porridge-right" name="porridge" value="right" checked>
+            <label for="porridge-right">Just right?</label>
+        </fieldset>
 
-    Was the porridge
-    Too hot?
-    Too cold?
-    Just right?
+        <fieldset>
+            <legend>Were the beds</legend>
+            <input type="radio" id="bed-hard" name="bed" value="hard" checked>
+            <label for="bed-hard">Too hard?</label>
+            <input type="radio" id="bed-soft" name="bed" value="soft" checked>
+            <label for="bed-soft">Too soft?</label>
+            <input type="radio" id="bed-right" name="bed" value="right" checked>
+            <label for="bed-right">Just right?</label>
+        </fieldset>
 
-    Were the beds
-    Too hard?
-    Too soft?
-    Just right?
-
-    Describe the chairs (select all you agree with)
-    Comfy
-    Luxurious
-    Hi-tech
-    Pretty
-    Majestic
-
+                <fieldset>
+            <legend>Describe the chairs (select all you agree with)</legend>
+            <input type="checkbox" id="chair-comfy" name="chair">
+            <label for="chair-comfy">Comfy</label>
+            <input type="checkbox" id="chair-luxurious" name="chair">
+            <label for="chair-luxurious">Luxurious</label>
+            <input type="checkbox" id="chair-hi-tech" name="chair">
+            <label for="chair-hi-tech">Hi-tech</label>
+            <input type="checkbox" id="chair-pretty" name="chair">
+            <label for="chair-pretty">Pretty</label>
+            <input type="checkbox" id="chair-majestic" name="chair">
+            <label for="chair-majestic">Majestic</label>
+        </fieldset>
+    </div>
+</form>
     --
 
-    About your hosts
+    <h2>>About your hosts</h2>
 
     Who's your favorite bear?
     Papa bear
@@ -62,13 +81,13 @@ This is the Assignment 4 Part 5 page for Web Development - Fundamentals
 
     --
 
-    Any other feedback?
+    <h2>Any other feedback?</h2>
 
     Give us your comments
 
     --
 
-    Your details
+    <h2>Your details</h2>
 
     Name
     Email
