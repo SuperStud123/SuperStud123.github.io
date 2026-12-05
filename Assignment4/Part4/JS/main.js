@@ -18,7 +18,7 @@ function randomRGB() {
   return `rgb(${random(0, 255)},${random(0, 255)},${random(0, 255)})`;
 }
 
-class Ball {
+class Shape {
   constructor(x, y, velX, velY, color, size) {
     this.x = x;
     this.y = y;
@@ -26,6 +26,15 @@ class Ball {
     this.velY = velY;
     this.color = color;
     this.size = size;
+  }
+}
+
+class Ball {
+  constructor(x, y, velX, velY, color, size) {
+    super(Shape);
+    this.color = color;
+    this.size = size;
+    exists(true);
   }
 
   draw() {
@@ -58,7 +67,7 @@ class Ball {
 
   collisionDetect() {
     for (const ball of balls) {
-      if (!(this === ball)) {
+      if (!(this === ball) && ball.exists) {
         const dx = this.x - ball.x;
         const dy = this.y - ball.y;
         const distance = Math.sqrt(dx * dx + dy * dy);
@@ -83,7 +92,7 @@ while (balls.length < 25) {
     random(-7, 7),
     random(-7, 7),
     randomRGB(),
-    size
+    size()
   );
 
   balls.push(ball);
@@ -103,3 +112,4 @@ function loop() {
 }
 
 loop();
+
